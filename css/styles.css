@@ -1,0 +1,396 @@
+/* GLOBAL STYLES */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #101114;
+    color: #f5f5f5;
+    font-family: Inter, Arial, sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: "Space Grotesk", Arial, sans-serif;
+    margin: 0 0 16px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    letter-spacing: -2px;
+}
+
+h1 span, .g-brand span {
+    color: #facc15;
+}
+
+h2 {
+    font-size: 1.7rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p {
+    margin: 0 0 16px 16px;
+}
+
+a {
+    color: #facc15;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+main > section {
+    margin-top: 64px;
+}
+
+.g-site-shell {
+    max-width: 1200px;
+    margin: auto;
+    padding: 26px 24px 40px 24px;
+}
+
+.g-site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #2d3036;
+}
+
+.g-brand {
+    font-family: "Space Grotesk", Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f5f5f5;
+}
+
+.g-site-nav, .g-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.g-site-nav a {
+    color: #c7c7ce;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.g-site-nav a:hover {
+    background: #25272e;
+    color: #f5f5f5;
+}
+
+.g-site-nav .g-current {
+    color: #facc15;
+    background: #292619;
+}
+
+.g-button {
+    display: inline-block;
+    background: #facc15;
+    color: #101114;
+    font-weight: 700;
+    padding: 12px 20px;
+    border: 1px solid #facc15;
+    border-radius: 8px;
+}
+
+.g-button:hover {
+    background: #ffe16a;
+}
+
+.g-button-secondary {
+    background: transparent;
+    color: #f5f5f5;
+    border-color: #545761;
+}
+
+.g-button-secondary:hover {
+    background: #25272e;
+}
+
+.g-label {
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #facc15;
+    margin-bottom: 12px;
+}
+
+.g-subtitle {
+    color: #b6b6bf;
+    max-width: 720px;
+}
+
+.g-section-title {
+    margin-bottom: 24px;
+}
+
+.g-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.g-card {
+    min-width: 0;
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #34363e;
+    border-radius: 12px;
+    background: #1c1e23;
+}
+
+.g-card-title {
+    margin: 0 0 10px;
+}
+
+.g-card p:last-child {
+    margin-bottom: 0;
+}
+
+.g-media {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.g-tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 12px 0 0;
+    list-style: none;
+}
+
+.g-tech-stack li {
+    padding: 4px 9px;
+    border: 1px solid #454851;
+    border-radius: 6px;
+    color: #e0e0e5;
+    font-size: .82rem;
+}
+
+.g-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.g-site-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 64px;
+    padding-top: 20px;
+    border-top: 1px solid #2d3036;
+    font-size: .9rem;
+    color: #b6b6bf;
+}
+
+.g-site-footer p {
+    margin: 0;
+}
+
+.g-site-footer span {
+    color: #facc15;
+}
+
+/* PAGE: HOME (#p-home) */
+#p-home #s-title-head {
+    padding: 56px 0px 40px 0px;
+    border-bottom: 1px solid #2d3036;
+}
+
+#p-home #s-title-head h1 {
+    font-size: 5rem;
+}
+
+#p-home #s-title-head h2 {
+    color: #b6b6bf;
+}
+
+#p-home #s-title-head .g-actions {
+    margin-top: 28px;
+}
+
+#p-home #s-featured .g-grid,
+#p-home #s-services .g-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+#p-home #s-about {
+    padding: 32px;
+    margin-top: 32px;
+}
+
+
+/* PAGE: RESUME (#p-resume) */
+#p-resume #s-details {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 28px;
+    margin-top: 32px;
+    align-items: start;
+}
+
+
+#p-resume #s-details > .g-stack:first-child {
+    position: sticky;
+    top: 24px;
+}
+
+#p-resume #s-skills h3 {
+    margin-top: 20px;
+}
+
+#p-resume #s-experience .g-card,
+#p-resume #s-education .g-card {
+    margin-bottom: 16px;
+}
+
+#p-resume #s-experience ul {
+    padding-left: 20px;
+    margin-bottom: 0px;
+}
+
+/* PAGE: WEB APPS (#p-web-apps) WIP */
+#p-web-apps #s-projects .g-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+/* PAGE: CREATIVE WORK (#p-creative-work) */
+#p-creative-work #s-categories {
+    margin-top: 32px;
+}
+
+#p-creative-work #s-categories .g-site-nav a {
+    border: 1px solid #454851;
+}
+
+#p-creative-work #s-animation .g-grid,
+#p-creative-work #s-editing .g-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+#p-creative-work #s-videography .g-grid {
+    grid-template-columns: 1fr 1fr;
+}
+
+#p-creative-work #s-animation video,
+#p-creative-work #s-videography video {
+    max-height: 460px;
+    background: #101114;
+    object-fit: contain;
+}
+
+#p-creative-work #s-photography .g-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+#p-creative-work #s-photography .g-card {
+    padding: 8px;
+}
+
+#p-creative-work #s-photography img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+#p-creative-work #s-photography figcaption {
+    font-size: .8rem;
+    color: #b6b6bf;
+    padding: 0 4px 4px;
+}
+
+/* RESPONSIVE STYLES */
+@media (max-width: 900px) {
+    #p-home #s-featured .g-grid,
+    #p-home #s-services .g-grid,
+    #p-web-apps #s-projects .g-grid,
+    #p-creative-work #s-animation .g-grid,
+    #p-creative-work #s-editing .g-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    #p-creative-work #s-photography .g-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .g-site-shell {
+        padding: 16px 16px 32px 16px;
+    }
+
+    .g-site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .g-site-nav {
+        gap: 4px;
+    }
+
+    .g-site-nav a {
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 2.45rem;
+        letter-spacing: -1px;
+    }
+
+    main > section {
+        margin-top: 40px;
+    }
+
+    .g-card {
+        padding: 16px;
+    }
+
+    #p-home #s-title-head {
+        padding: 24px 0 30px;
+    }
+
+    #p-home #s-title-head h1 {
+        font-size: 3.2rem;
+    }
+
+    #p-home #s-featured .g-grid,
+    #p-home #s-services .g-grid,
+    #p-resume #s-details,
+    #p-web-apps #s-projects .g-grid,
+    #p-creative-work #s-animation .g-grid,
+    #p-creative-work #s-videography .g-grid,
+    #p-creative-work #s-editing .g-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #p-resume #s-details > .g-stack:first-child {
+    position: static;
+    }
+
+    #p-creative-work #s-photography .g-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .g-site-footer {
+        margin-top: 40px;
+    }
+}
