@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>GPS CSS Methodology - Structure</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body id="p-home">
+        <div class="g-site-shell">
+            <header id="s-header" class="g-site-header">
+                <div>
+                    <p class="g-card-title">WEBD1000 CSS Practice</p>
+                    <h1>GPS CSS Methodology</h1>
+                </div>
+                <nav class="g-site-nav">
+                    <a class="g-current" href="index.html">Overview</a>
+                    <a href="checklist.html">Checklist</a>
+                </nav>
+            </header>
+
+            <main>
+                <section id="s-intro">
+                    <p class="g-card-title">Overview</p>
+                    <h2>GPS organizes CSS into Global, Page, and Section styling.</h2>
+                    <p>
+                        The goal of GPS is to make it easier to see which rules are shared across the whole
+                        website, which rules only belong to one page, and which rules only belong to one part of
+                        a page.
+                    </p>
+                </section>
+
+                <section id="s-structure">
+                    <article class="g-card">
+                        <div class="circle"></div>
+                        <h3>Global styles</h3>
+                        <p>Are class style rules that are repeated in multiple places on a webpage and / or multiple webpages. The name of the class style rules must be prefixed with a <code>g-</code> such as <code>.g-headings</code>.</p>
+                    </article>
+                    <article class="g-card">
+                        <div class="square"></div>
+                        <h3>Page styles</h3>
+                        <p>Are id style rules that identify each webpage. They must be unique across the website. There will only be one page style per webpage (HTML file). The nume of the id style rule must be prefixed with a <code>p-</code> such as <code>#p-home</code>.</p>
+                    </article>
+                    <article class="g-card">
+                        <div class="pill"></div>
+                        <h3>Section styles</h3>
+                        <p>Are id style rules that define major areas of a webpage. The name of the id style rule must be prefixed with a <code>s-</code> such as <code>#s-header</code>.</p>
+                    </article>
+                </section>
+            </main>
+
+            <footer id="s-footer" class="g-site-footer">
+                <p>GPS CSS Methodology &middot; Practice website for refactoring selectors into Global, Page, and Section groups</p>
+            </footer>
+        </div>
+    </body>
+</html>

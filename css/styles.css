@@ -245,11 +245,17 @@ main > section {
     align-items: start;
 }
 
+#p-resume #s-details span {
+    display: block;
+    margin-top: 5px;
+    color: #facc15;
+}
 
 #p-resume #s-details > .g-stack:first-child {
     position: sticky;
     top: 24px;
 }
+
 
 #p-resume #s-skills h3 {
     margin-top: 20px;

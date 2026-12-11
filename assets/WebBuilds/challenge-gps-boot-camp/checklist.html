@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>GPS CSS Methodology - Checklist</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body id="p-checklist">
+        <div class="g-site-shell">
+            <header id="s-header" class="g-site-header">
+                <div>
+                    <p class="g-card-title">WEBD1000 CSS Practice</p>
+                    <h1>GPS CSS Methodology</h1>
+                </div>
+                <nav class="g-site-nav">
+                    <a href="index.html">Overview</a>
+                    <a class="g-current" href="checklist.html">Checklist</a>
+                </nav>
+            </header>
+
+            <main>
+                <section id="s-intro">
+                    <p class="g-card-title">Refactor order</p>
+                    <h2>Workflow for converting a website to GPS</h2>
+                    <p>Use this page as a guide to migrating a website to the GPS CSS Methodology.</p>
+                </section>
+
+                <section id="s-workflow">
+                    <div class="g-card">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Step</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Find all class style rules that are applied throughout the website on multiple pages. These are your global styles. Rename them all to include the required <code>g-</code> prefix in the HTML and CSS.</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Add a unique Page ID to the top of each page (each HTML file), usually on a top level element or even the <code>&lt;body&gt;</code> element.</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>Add section IDs within each webpage where they are needed to designate major areas.</td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>Rework the CSS selectors in the stylesheet to target elements by using the newly added page and section IDs. If a selector is not a global selector, it should be targeted with a page id followed by a section id. Example: <code>#p-home #s-header</code>.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+
+            <footer id="s-footer" class="g-site-footer">
+                <p>GPS CSS Methodology &middot; Practice website for refactoring selectors into Global, Page, and Section groups</p>
+            </footer>
+        </div>
+    </body>
+</html>

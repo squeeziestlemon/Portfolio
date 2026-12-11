@@ -1,0 +1,157 @@
+/* GLOBAL STYLES */
+
+body {
+    margin: 0;
+    background: #616161;
+    color: #19324a;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: #19324a;
+    text-decoration: none;
+    padding: 10px 16px;
+    border: 2px solid #19324a;
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+main > section {
+    margin-top: 28px;
+}
+
+.g-site-shell {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px 48px;
+}
+
+.g-site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    padding-bottom: 24px;
+    border-bottom: 4px solid #19324a;
+}
+
+h1,
+h2 {
+    margin: 0;
+}
+
+.g-card-title {
+    margin: 0 0 10px;
+    color: #6f7f92;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.g-site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.g-site-nav .g-current {
+    background: #19324a;
+    color: #ffffff;
+}
+
+.g-card {
+    background: #ffffff;
+    border: 2px solid #c8d7ea;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.g-site-footer {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 2px solid #c8d7ea;
+    color: #4f6479;
+    font-size: 0.95rem;
+}
+
+/* PAGE: HOME (#p-home) */
+/* Section styles */
+
+#p-home #s-intro {
+    max-width: 720px;
+}
+
+#p-home #s-structure {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#p-home #s-structure .g-card {
+    flex: 1 1 220px;
+    padding: 22px;
+}
+
+#p-home #s-structure h3 {
+    margin-top: 0;
+}
+
+#p-home #s-structure .circle {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    background: #5ca8ff;
+}
+
+#p-home #s-structure .square {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 18px;
+    border-radius: 16px;
+    background: #7f66ff;
+}
+
+#p-home #s-structure .pill {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 18px;
+    border-radius: 999px;
+    background: #ff8d66;
+}
+
+/* PAGE: CHECKLIST (#p-checklist) */
+/* Section styles */
+
+#p-checklist #s-intro {
+    max-width: 620px;
+}
+
+#p-checklist #s-workflow .g-card {
+    padding: 16px;
+}
+
+#p-checklist #s-workflow table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#p-checklist #s-workflow th,
+#p-checklist #s-workflow td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+#p-checklist #s-workflow thead th {
+    background: #19324a;
+    color: #ffffff;
+}
+
+#p-checklist #s-workflow tbody tr:nth-child(even) {
+    background: #edf4ff;
+}
